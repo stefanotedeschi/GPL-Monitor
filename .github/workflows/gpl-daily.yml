@@ -51,7 +51,7 @@ jobs:
         run: python3 gpl_monitor.py --state state/last_prices.json $FLAGS  # Python già presente su ubuntu-latest
       - name: Salva prezzi di oggi
         if: steps.send.outputs.saved == 'true'
-        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: state/last_prices.json
           key: gpl-state-${{ github.run_id }}
